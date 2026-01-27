@@ -9,7 +9,7 @@ pcb_width = 53;
 pcb_length = 95;
 pcb_thickness = 1.6;
 pcb_lone_bolt_x_offset = pcb_width - (5 * 2);
-pcb_lone_bolt_y_offset = 50.5 - 44.5;
+pcb_lone_bolt_y_offset = 44.5 - 50.5;
 pcb_bolt_x_spacing = pcb_width - (2.5 * 2);
 pcb_bolt_y_spacing = pcb_length - (7.5 * 2);
 pcb_bolt_hole_size = 3.2;
@@ -81,15 +81,17 @@ module box() {
 			cylinder(r2 = 1.5, r1 = 3.5, h = 2.3);
 
 		// Cutout for USB Connector
-		usb_opening_height = 3.8;
-		translate([ 0, pcb_length / 2, base_thickness + pcb_standoff_height + pcb_thickness + usb_opening_height / 2 ])
+		usb_opening_height = 4.2;
+		translate(
+			[ 0, pcb_length / 2, base_thickness + pcb_standoff_height + pcb_thickness + usb_opening_height / 2 - 0.2 ])
 			cube([ 9.5, 10, usb_opening_height ], center = true);
 
 		// Cutout for power LED
-		led_width = 5;
-		led_height = 2;
+		led_width = 5.2;
+		led_height = 2.2;
 		translate([
-			pcb_width / 2 - 4.910, pcb_length / 2, base_thickness + pcb_standoff_height + pcb_thickness + led_height / 2
+			pcb_width / 2 - 4.910, pcb_length / 2,
+			base_thickness + pcb_standoff_height + pcb_thickness + led_height / 2 - 0.1
 		]) cube([ led_width, 10, led_height ], center = true);
 	}
 }
