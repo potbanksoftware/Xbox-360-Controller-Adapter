@@ -757,8 +757,6 @@ Wire Notes Line
 	3550 4100 3550 3050
 Wire Notes Line
 	4500 3050 4500 4100
-Wire Notes Line
-	5500 3050 5500 4100
 Wire Wire Line
 	1950 1350 1600 1350
 Wire Wire Line
@@ -775,6 +773,56 @@ Wire Notes Line
 	6000 2150 6000 500 
 Wire Notes Line
 	3850 2150 3850 3050
+$Comp
+L Device:R R4
+U 1 1 69A1F6C0
+P 4700 2650
+F 0 "R4" V 4493 2650 50  0000 C CNN
+F 1 "10k" V 4584 2650 50  0000 C CNN
+F 2 "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" V 4630 2650 50  0001 C CNN
+F 3 "~" H 4700 2650 50  0001 C CNN
+	1    4700 2650
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:R R5
+U 1 1 69A26D1D
+P 4700 2800
+F 0 "R5" V 4585 2800 50  0000 C CNN
+F 1 "10k" V 4494 2800 50  0000 C CNN
+F 2 "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" V 4630 2800 50  0001 C CNN
+F 3 "~" H 4700 2800 50  0001 C CNN
+	1    4700 2800
+	0    -1   -1   0   
+$EndComp
+Text Notes 4300 2350 0    50   ~ 0
+Pull Ups
+Text GLabel 4550 2650 0    50   Input ~ 0
+XBOX_DATA
+Text GLabel 4550 2800 0    50   Output ~ 0
+XBOX_CLOCK
+$Comp
+L power:+3V3 #PWR015
+U 1 1 69A32FBE
+P 5000 2500
+F 0 "#PWR015" H 5000 2350 50  0001 C CNN
+F 1 "+3V3" H 5015 2673 50  0000 C CNN
+F 2 "" H 5000 2500 50  0001 C CNN
+F 3 "" H 5000 2500 50  0001 C CNN
+	1    5000 2500
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5000 2500 5000 2650
+Wire Wire Line
+	5000 2800 4850 2800
+Wire Wire Line
+	4850 2650 5000 2650
+Connection ~ 5000 2650
+Wire Wire Line
+	5000 2650 5000 2800
+Wire Notes Line
+	5500 2150 5500 4100
 Wire Notes Line
 	2550 2150 7800 2150
 $EndSCHEMATC
