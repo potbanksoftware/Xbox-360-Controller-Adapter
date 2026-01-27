@@ -1,1 +1,4 @@
 gerbers
+*.kicad_pcb-bak
+*.sch-bak
+*.stl
