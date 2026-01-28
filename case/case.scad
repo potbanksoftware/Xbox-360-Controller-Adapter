@@ -73,15 +73,15 @@ module box() {
 			cylinder(d = pcb_bolt_hole_size, h = 10);
 
 		// Countersinks
-		translate([ -pcb_bolt_x_spacing / 2, pcb_bolt_y_spacing / 2 + pcb_offset ])
+		translate([ -pcb_bolt_x_spacing / 2, pcb_bolt_y_spacing / 2 + pcb_offset, -0.3 ])
 			cylinder(r2 = 1.5, r1 = 3.5, h = 2.3);
-		translate([ -pcb_bolt_x_spacing / 2, -pcb_bolt_y_spacing / 2 + pcb_offset ])
+		translate([ -pcb_bolt_x_spacing / 2, -pcb_bolt_y_spacing / 2 + pcb_offset, -0.3 ])
 			cylinder(r2 = 1.5, r1 = 3.5, h = 2.3);
-		translate([ pcb_lone_bolt_x_offset / 2, -pcb_lone_bolt_y_offset / 2 + pcb_offset ])
+		translate([ pcb_lone_bolt_x_offset / 2, -pcb_lone_bolt_y_offset / 2 + pcb_offset, -0.3 ])
 			cylinder(r2 = 1.5, r1 = 3.5, h = 2.3);
 
 		// Cutout for USB Connector
-		usb_opening_height = 4.2;
+		usb_opening_height = 4.1;
 		translate(
 			[ 0, pcb_length / 2, base_thickness + pcb_standoff_height + pcb_thickness + usb_opening_height / 2 - 0.2 ])
 			cube([ 9.5, 10, usb_opening_height ], center = true);
@@ -138,11 +138,11 @@ module lid() {
 			cylinder(d = pcb_bolt_hole_size, h = 10);
 
 		// Countersinks
-		translate([ -pcb_bolt_x_spacing / 2, pcb_bolt_y_spacing / 2 + pcb_offset, 20 - 2.3 ])
+		translate([ -pcb_bolt_x_spacing / 2, pcb_bolt_y_spacing / 2 + pcb_offset, 20 - 3.7 ])
 			cylinder(r1 = 1.5, r2 = 3.5, h = 2.3);
-		translate([ -pcb_bolt_x_spacing / 2, -pcb_bolt_y_spacing / 2 + pcb_offset, 20 - 2.3 ])
+		translate([ -pcb_bolt_x_spacing / 2, -pcb_bolt_y_spacing / 2 + pcb_offset, 20 - 3.7 ])
 			cylinder(r1 = 1.5, r2 = 3.5, h = 2.3);
-		translate([ pcb_lone_bolt_x_offset / 2, -pcb_lone_bolt_y_offset / 2 + pcb_offset, 20 - 2.3 ])
+		translate([ pcb_lone_bolt_x_offset / 2, -pcb_lone_bolt_y_offset / 2 + pcb_offset, 20 - 3.7 ])
 			cylinder(r1 = 1.5, r2 = 3.5, h = 2.3);
 
 		// TODO: LED ring and sync button
