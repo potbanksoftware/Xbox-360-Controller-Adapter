@@ -73,6 +73,7 @@ void setup() {
 
 void loop() {
 	// put your main code here, to run repeatedly:
+
 	if (digitalRead(PWR_SW_PIN) == 0) {
 		// Sync button pressed
 		// TODO: require button to be held for x ms
@@ -81,14 +82,14 @@ void loop() {
 		sendword(160);
 		delay(100);
 		sendword(XBOX_SYNC); // Tell the RF module to sync with controllers!
-    // for (int i=0; i<=30; i++){
-    //   sendword(160);
-    //   delay(500);
-    //   sendword(175);
-    //   delay(500);
-    // }
-		delay(6000);		 // Diable the sync button for a couple of seconds
-    // sendword(0x0D0);
-    // sendword(XBOX_GREEN_ALL);
+		// for (int i=0; i<=30; i++){
+		//   sendword(160);
+		//   delay(500);
+		//   sendword(175);
+		//   delay(500);
+		// }
+		delay(6000); // Diable the sync button for a couple of seconds
+		// sendword(0x0D0);
+		// sendword(XBOX_GREEN_ALL);
 	}
 }
