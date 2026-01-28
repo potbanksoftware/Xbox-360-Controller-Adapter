@@ -16,6 +16,8 @@
 
 #define XBOX_GREEN_ALL 0x0AF // Turn on all green LEDs
 
+#define XBOX_LED_INIT 0x084
+
 // This function sends the lower ten bits of a 16 bit value to the RF module
 // Bits are clocked out MSB first
 void sendword(uint16_t werd) {
@@ -58,9 +60,15 @@ void setup() {
 	// delay(3000); // Give the RF module a moment (3s) to boot up before we start slinging data at it.
 	delay(16000); // Give the RF module a moment (16s) to boot up before we start slinging data at it.
 
+#ifdef INIT_NO_ANIM
+	sendword(XBOX_LED_INIT);
+	delay(6000);
+	sendword(XBOX_LED_INIT);
+#else
 	sendword(XBOX_BOOTANIM);
 	// delay(6000);
 	// sendword(XBOX_GREEN_ALL);
+#endif
 }
 
 void loop() {
