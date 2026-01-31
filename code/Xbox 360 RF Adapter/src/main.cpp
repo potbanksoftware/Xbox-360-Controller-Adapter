@@ -88,7 +88,7 @@ void loop() {
 		//   sendword(175);
 		//   delay(500);
 		// }
-		delay(6000); // Diable the sync button for a couple of seconds
+		delay(10000); // Diable the sync button for a couple of seconds
 		// sendword(0x0D0);
 		// sendword(XBOX_GREEN_ALL);
 	}
