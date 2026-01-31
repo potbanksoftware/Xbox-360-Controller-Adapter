@@ -119,7 +119,7 @@ module lid() {
 				}
 
 				// Slice off bottom
-				translate([ 0, 0, h / 2 - base_thickness ]) cube([ width + 1, depth, h ], center = true);
+				translate([ 0, 0, h / 2 - base_thickness-0.5 ]) cube([ width + 1, depth, h ], center = true);
 			}
 
 			// TODO: support in middle
