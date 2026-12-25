@@ -26,7 +26,7 @@ This repository contains the PCB design files to adapt an Xbox 360 RF board to a
 | J2		| 4 pin right angle 2.54mm "DuPont" header	| Optional. For power and data instead of USB C. Fit this or J1, R1 & R2				|
 | U2		| ATtiny414									| https://www.mouser.co.uk/en/ProductDetail/Microchip-TechnologyATTINY414-SSNR			|
 | U1		| AZ1117-3.3 SOT-89-3						| https://www.mouser.co.uk/en/ProductDetail/Diodes-Incorporated/AZ1117CR-3.3TRG1		|
-| C1 C2		| 10uF Electrolytic Capacitor, 4mm diameter | https://www.mouser.co.uk/en/ProductDetail/Panasonic-Industry/EEE-1EA100WR TODO: check |
+| C1 C2		| 10uF Electrolytic Capacitor, 4mm diameter | https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/865080440002					|
 | J3		| 7 pin right angle 2.54mm "DuPont" header	| For wires running to RF board.														|
 | D1		| 5mm x 2mm rectangular LED (red)			| https://www.aliexpress.com/item/1005007537249043.html									|
 | R3		| 0805 Resistor 1kΩ							| For power LED D1 																		|
