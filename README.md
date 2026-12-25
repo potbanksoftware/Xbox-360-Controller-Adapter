@@ -21,14 +21,14 @@ This repository contains the PCB design files to adapt an Xbox 360 RF board to a
 
 | Reference	| Description								| Notes																					|
 | ---------	| ----------------------------------------- | ------------------------------------------------------------------------------------- |
-| J1		| USB Type C socket (XXX pins)				| TODO: Link																			|
+| J1		| USB Type C socket (XXX pins)				| https://www.aliexpress.com/item/1005007419369264.html (Q 16Pin version)				|
 | R1 R2		| 0805 Resistor 5.1kΩ						| USB C CC pin resistors																|
 | J2		| 4 pin right angle 2.54mm "DuPont" header	| Optional. For power and data instead of USB C. Fit this or J1, R1 & R2				|
-| U2		| ATtiny414-SS								| TODO: Link																			|
-| U1		| AZ1117-3.3								| TODO: Link																			|
-| C1 C2		| 10uF Electrolytic Capacitor				| TODO: Link (Capacitor_SMD:CP_Elec_4x5.4)												|
+| U2		| ATtiny414									| https://www.mouser.co.uk/en/ProductDetail/Microchip-TechnologyATTINY414-SSNR			|
+| U1		| AZ1117-3.3 SOT-89-3						| https://www.mouser.co.uk/en/ProductDetail/Diodes-Incorporated/AZ1117CR-3.3TRG1		|
+| C1 C2		| 10uF Electrolytic Capacitor, 4mm diameter | https://www.mouser.co.uk/en/ProductDetail/Panasonic-Industry/EEE-1EA100WR TODO: check |
 | J3		| 7 pin right angle 2.54mm "DuPont" header	| For wires running to RF board.														|
-| D1		| 5mm x 2mm rectangular LED (red)			| TODO: Link																			|
+| D1		| 5mm x 2mm rectangular LED (red)			| https://www.aliexpress.com/item/1005007537249043.html									|
 | R3		| 0805 Resistor 1kΩ							| For power LED D1 																		|
 | C3		| 100nF Ceramic Capacitor 0808				| For U2																				|
 | J4		| 6 pin right angle 2.54mm "DuPont" header 	| For programming and UART.																|
@@ -55,21 +55,19 @@ The final wire, for the button in the middle of the LED ring, must be soldered t
 ![Photograph of wiring between PCB and RF board](https://github.com/potbanksoftware/Xbox-360-Controller-Adapter/blob/master/images/wiring_assembly.JPG)
 
 
-| Pin | Function | Connect To |
-| --- | -------- | ---------- |
-| 1	  | 3.3V     | TP18       |
-| 2	  | D–       | TP14       |
-| 3	  | D+       | TP13       |
-| 4	  | Switch   | TODO       |
-| 5	  | Data     | TP16       |
-| 6	  | Clock    | TP15       |
-| 7	  | Ground   | TP19       |
+| Pin | Function | Connect To     |
+| --- | -------- | -------------- |
+| 1	  | 3.3V     | TP18           |
+| 2	  | D–       | TP14           |
+| 3	  | D+       | TP13           |
+| 4	  | Switch   | Main connector |
+| 5	  | Data     | TP16           |
+| 6	  | Clock    | TP15           |
+| 7	  | Ground   | TP19           |
 
 
 
 ### Case Assembly
-
-TODO
 
 Cut an approximately 55mmx45mm square of vellum, coated paper or plain printer paper.
 Punch four holes to match the positions of the pegs on the case lid.
@@ -82,7 +80,7 @@ Then place back over pegs and use a soldering iron (a heat-set insert tip works 
 
 TODO: routing wires
 
-Insert the PCB into the case with the components facing up. 
+Insert the PCB into the case with the components facing up.
 Secure the PCB in place with the 16mm bolts and 7mm hex standoffs.
 
 ![Photograph of the PCB inserted into the case with bolts and standoffs installed](https://github.com/potbanksoftware/Xbox-360-Controller-Adapter/blob/master/images/case_with_pcb.JPG)
@@ -91,7 +89,7 @@ Connect the wires from the RP board, being mindful of correct orientation.
 
 ![Photograph of wiring between PCB and RF board](https://github.com/potbanksoftware/Xbox-360-Controller-Adapter/blob/master/images/wiring_assembly.JPG)
 
-Then place the RF board into the case and onto the bolts. It can be a little stiff. 
+Then place the RF board into the case and onto the bolts. It can be a little stiff.
 Secure the RF board with the 5mm hex standoffs.
 
 ![Photograph of the RF board inserted into the case with standoffs installed](https://github.com/potbanksoftware/Xbox-360-Controller-Adapter/blob/master/images/case_with_rf.JPG)
