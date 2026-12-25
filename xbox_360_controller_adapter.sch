@@ -22,7 +22,7 @@ F 1 "MountingHole" H 3900 3355 50  0000 L CNN
 F 2 "domdfcoding:MountingHole_3.2mm_M3_DIN965_Bare" H 3800 3400 50  0001 C CNN
 F 3 "~" H 3800 3400 50  0001 C CNN
 	1    3800 3400
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 $Comp
 L Mechanical:MountingHole H2
@@ -33,7 +33,7 @@ F 1 "MountingHole" H 3900 3555 50  0000 L CNN
 F 2 "domdfcoding:MountingHole_3.2mm_M3_DIN965_Bare" H 3800 3600 50  0001 C CNN
 F 3 "~" H 3800 3600 50  0001 C CNN
 	1    3800 3600
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 $Comp
 L Mechanical:MountingHole H3
@@ -44,7 +44,7 @@ F 1 "MountingHole" H 3900 3755 50  0000 L CNN
 F 2 "domdfcoding:MountingHole_3.2mm_M3_DIN965_Bare" H 3800 3800 50  0001 C CNN
 F 3 "~" H 3800 3800 50  0001 C CNN
 	1    3800 3800
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 $Comp
 L Connector:USB_C_Receptacle_USB2.0 J1
@@ -55,7 +55,7 @@ F 1 "USB_C_Receptacle_USB2.0" H 1107 2526 50  0000 C CNN
 F 2 "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12" H 1150 1750 50  0001 C CNN
 F 3 "https://www.usb.org/sites/default/files/documents/usb_type-c.zip" H 1150 1750 50  0001 C CNN
 	1    1000 1750
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 $Comp
 L power:+5V #PWR01
@@ -66,7 +66,7 @@ F 1 "+5V" H 1765 1173 50  0000 C CNN
 F 2 "" H 1750 1000 50  0001 C CNN
 F 3 "" H 1750 1000 50  0001 C CNN
 	1    1750 1000
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 Wire Wire Line
 	1750 1000 1750 1150
@@ -81,7 +81,7 @@ F 1 "PWR_FLAG" V 1750 1128 50  0000 L CNN
 F 2 "" H 1750 1000 50  0001 C CNN
 F 3 "~" H 1750 1000 50  0001 C CNN
 	1    1750 1000
-	0    1    1    0   
+	0    1    1    0
 $EndComp
 Connection ~ 1750 1000
 $Comp
@@ -93,7 +93,7 @@ F 1 "GND" H 1005 2577 50  0000 C CNN
 F 2 "" H 1000 2750 50  0001 C CNN
 F 3 "" H 1000 2750 50  0001 C CNN
 	1    1000 2750
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 Wire Wire Line
 	1000 2750 1000 2650
@@ -106,7 +106,7 @@ F 1 "GND" H 705 2577 50  0000 C CNN
 F 2 "" H 700 2750 50  0001 C CNN
 F 3 "" H 700 2750 50  0001 C CNN
 	1    700  2750
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 Wire Wire Line
 	700  2750 700  2650
@@ -119,7 +119,7 @@ F 1 "PWR_FLAG" V 1000 2878 50  0000 L CNN
 F 2 "" H 1000 2750 50  0001 C CNN
 F 3 "~" H 1000 2750 50  0001 C CNN
 	1    1000 2750
-	0    1    1    0   
+	0    1    1    0
 $EndComp
 Connection ~ 1000 2750
 $Comp
@@ -131,7 +131,7 @@ F 1 "5.1k" V 1984 1350 50  0000 C CNN
 F 2 "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" V 2030 1350 50  0001 C CNN
 F 3 "~" H 2100 1350 50  0001 C CNN
 	1    2100 1350
-	0    1    1    0   
+	0    1    1    0
 $EndComp
 $Comp
 L power:GND #PWR02
@@ -142,7 +142,7 @@ F 1 "GND" H 2405 1427 50  0000 C CNN
 F 2 "" H 2400 1600 50  0001 C CNN
 F 3 "" H 2400 1600 50  0001 C CNN
 	1    2400 1600
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 Wire Wire Line
 	2400 1600 2400 1450
@@ -190,7 +190,7 @@ F 1 "Conn_01x04" H 4968 1426 50  0000 C CNN
 F 2 "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal" H 5050 1200 50  0001 C CNN
 F 3 "~" H 5050 1200 50  0001 C CNN
 	1    5050 1200
-	-1   0    0    -1  
+	-1   0    0    -1
 $EndComp
 Text Notes 1000 650  0    50   ~ 0
 USB C Power & Data
@@ -212,8 +212,8 @@ F 0 "#PWR05" H 5400 800 50  0001 C CNN
 F 1 "+5V" H 5415 1123 50  0000 C CNN
 F 2 "" H 5400 950 50  0001 C CNN
 F 3 "" H 5400 950 50  0001 C CNN
-	1    5400 950 
-	1    0    0    -1  
+	1    5400 950
+	1    0    0    -1
 $EndComp
 Wire Wire Line
 	5400 950  5400 1100
@@ -228,7 +228,7 @@ F 1 "GND" H 5405 1377 50  0000 C CNN
 F 2 "" H 5400 1550 50  0001 C CNN
 F 3 "" H 5400 1550 50  0001 C CNN
 	1    5400 1550
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 Wire Wire Line
 	5400 1550 5400 1400
@@ -243,7 +243,7 @@ F 1 "ATtiny414-SS" H 1150 5050 50  0000 C CNN
 F 2 "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm" H 1500 4250 50  0001 C CIN
 F 3 "http://ww1.microchip.com/downloads/en/DeviceDoc/40001912A.pdf" H 1500 4250 50  0001 C CNN
 	1    1500 4250
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 $Comp
 L power:GND #PWR019
@@ -254,7 +254,7 @@ F 1 "GND" H 1505 4877 50  0000 C CNN
 F 2 "" H 1500 5050 50  0001 C CNN
 F 3 "" H 1500 5050 50  0001 C CNN
 	1    1500 5050
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 Wire Wire Line
 	1500 5050 1500 4950
@@ -267,7 +267,7 @@ F 1 "AZ1117-3.3" H 6900 1351 50  0000 C CNN
 F 2 "Package_TO_SOT_SMD:SOT-89-3" H 6900 1450 50  0001 C CIN
 F 3 "https://www.diodes.com/assets/Datasheets/AZ1117.pdf" H 6900 1200 50  0001 C CNN
 	1    6900 1200
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 Text Notes 6600 700  0    50   ~ 0
 3v3 Regulator
@@ -280,7 +280,7 @@ F 1 "10uF" H 6333 1455 50  0000 R CNN
 F 2 "Capacitor_SMD:CP_Elec_4x5.4" H 6488 1350 50  0001 C CNN
 F 3 "~" H 6450 1500 50  0001 C CNN
 	1    6450 1500
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 $Comp
 L Device:CP C2
@@ -291,7 +291,7 @@ F 1 "10uF" H 7468 1455 50  0000 L CNN
 F 2 "Capacitor_SMD:CP_Elec_4x5.4" H 7388 1350 50  0001 C CNN
 F 3 "~" H 7350 1500 50  0001 C CNN
 	1    7350 1500
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 $Comp
 L power:GND #PWR09
@@ -302,7 +302,7 @@ F 1 "GND" H 6905 1427 50  0000 C CNN
 F 2 "" H 6900 1600 50  0001 C CNN
 F 3 "" H 6900 1600 50  0001 C CNN
 	1    6900 1600
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 Wire Wire Line
 	6900 1600 6900 1500
@@ -315,7 +315,7 @@ F 1 "GND" H 6455 1477 50  0000 C CNN
 F 2 "" H 6450 1650 50  0001 C CNN
 F 3 "" H 6450 1650 50  0001 C CNN
 	1    6450 1650
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 $Comp
 L power:GND #PWR011
@@ -326,7 +326,7 @@ F 1 "GND" H 7355 1477 50  0000 C CNN
 F 2 "" H 7350 1650 50  0001 C CNN
 F 3 "" H 7350 1650 50  0001 C CNN
 	1    7350 1650
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 $Comp
 L power:+5V #PWR07
@@ -337,7 +337,7 @@ F 1 "+5V" H 6465 1223 50  0000 C CNN
 F 2 "" H 6450 1050 50  0001 C CNN
 F 3 "" H 6450 1050 50  0001 C CNN
 	1    6450 1050
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 Wire Wire Line
 	6450 1050 6450 1200
@@ -359,7 +359,7 @@ F 1 "+3V3" H 7365 1223 50  0000 C CNN
 F 2 "" H 7350 1050 50  0001 C CNN
 F 3 "" H 7350 1050 50  0001 C CNN
 	1    7350 1050
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 Wire Wire Line
 	7350 1050 7350 1200
@@ -373,7 +373,7 @@ F 1 "Conn_01x07" H 2668 1826 50  0000 C CNN
 F 2 "Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Horizontal" H 2750 1400 50  0001 C CNN
 F 3 "~" H 2750 1400 50  0001 C CNN
 	1    2750 1400
-	-1   0    0    -1  
+	-1   0    0    -1
 $EndComp
 Wire Wire Line
 	3100 950  3100 1100
@@ -388,7 +388,7 @@ F 1 "GND" H 3105 1677 50  0000 C CNN
 F 2 "" H 3100 1850 50  0001 C CNN
 F 3 "" H 3100 1850 50  0001 C CNN
 	1    3100 1850
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 Wire Wire Line
 	3100 1850 3100 1700
@@ -423,7 +423,7 @@ F 1 "LED" H 3043 2726 50  0000 C CNN
 F 2 "LED_THT:LED_Rectangular_W5.0mm_H2.0mm_Horizontal_O3.81mm_Z1.0mm" H 3050 2600 50  0001 C CNN
 F 3 "~" H 3050 2600 50  0001 C CNN
 	1    3050 2600
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 $Comp
 L Device:R R3
@@ -434,7 +434,7 @@ F 1 "1k" V 3466 2600 50  0000 C CNN
 F 2 "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" V 3280 2600 50  0001 C CNN
 F 3 "~" H 3350 2600 50  0001 C CNN
 	1    3350 2600
-	0    -1   -1   0   
+	0    -1   -1   0
 $EndComp
 $Comp
 L power:GND #PWR013
@@ -445,7 +445,7 @@ F 1 "GND" H 2755 2577 50  0000 C CNN
 F 2 "" H 2750 2750 50  0001 C CNN
 F 3 "" H 2750 2750 50  0001 C CNN
 	1    2750 2750
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 Wire Wire Line
 	2750 2750 2750 2600
@@ -460,7 +460,7 @@ F 1 "+3V3" H 3665 2623 50  0000 C CNN
 F 2 "" H 3650 2450 50  0001 C CNN
 F 3 "" H 3650 2450 50  0001 C CNN
 	1    3650 2450
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 Wire Wire Line
 	3650 2450 3650 2600
@@ -479,7 +479,7 @@ F 1 "+3V3" H 1515 3573 50  0000 C CNN
 F 2 "" H 1500 3400 50  0001 C CNN
 F 3 "" H 1500 3400 50  0001 C CNN
 	1    1500 3400
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 Wire Wire Line
 	1500 3400 1500 3550
@@ -492,7 +492,7 @@ F 1 "100nF" H 3215 4105 50  0000 L CNN
 F 2 "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" H 3138 4000 50  0001 C CNN
 F 3 "~" H 3100 4150 50  0001 C CNN
 	1    3100 4150
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 $Comp
 L power:+3V3 #PWR016
@@ -503,7 +503,7 @@ F 1 "+3V3" H 3115 4023 50  0000 C CNN
 F 2 "" H 3100 3850 50  0001 C CNN
 F 3 "" H 3100 3850 50  0001 C CNN
 	1    3100 3850
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 $Comp
 L power:GND #PWR018
@@ -514,7 +514,7 @@ F 1 "GND" H 3105 4277 50  0000 C CNN
 F 2 "" H 3100 4450 50  0001 C CNN
 F 3 "" H 3100 4450 50  0001 C CNN
 	1    3100 4450
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 Wire Wire Line
 	3100 4450 3100 4300
@@ -535,7 +535,7 @@ F 1 "Conn_01x06" H 3818 1626 50  0000 C CNN
 F 2 "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Horizontal" H 3900 1300 50  0001 C CNN
 F 3 "~" H 3900 1300 50  0001 C CNN
 	1    3900 1300
-	-1   0    0    -1  
+	-1   0    0    -1
 $EndComp
 Text Notes 3850 750  0    50   ~ 0
 Programming/Debugging\nHeader
@@ -547,8 +547,8 @@ F 0 "#PWR020" H 4250 800 50  0001 C CNN
 F 1 "+5V" H 4265 1123 50  0000 C CNN
 F 2 "" H 4250 950 50  0001 C CNN
 F 3 "" H 4250 950 50  0001 C CNN
-	1    4250 950 
-	1    0    0    -1  
+	1    4250 950
+	1    0    0    -1
 $EndComp
 $Comp
 L power:+3V3 #PWR021
@@ -559,7 +559,7 @@ F 1 "+3V3" H 4415 1223 50  0000 C CNN
 F 2 "" H 4400 1050 50  0001 C CNN
 F 3 "" H 4400 1050 50  0001 C CNN
 	1    4400 1050
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 Text GLabel 4100 1300 2    50   BiDi ~ 0
 UPDI
@@ -580,7 +580,7 @@ F 1 "GND" H 4255 1577 50  0000 C CNN
 F 2 "" H 4250 1750 50  0001 C CNN
 F 3 "" H 4250 1750 50  0001 C CNN
 	1    4250 1750
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 Wire Wire Line
 	4250 1750 4250 1600
@@ -609,7 +609,7 @@ F 1 "5.1k" V 2306 1450 50  0000 C CNN
 F 2 "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" V 2030 1450 50  0001 C CNN
 F 3 "~" H 2100 1450 50  0001 C CNN
 	1    2100 1450
-	0    1    1    0   
+	0    1    1    0
 $EndComp
 Text GLabel 4100 1500 2    50   Output ~ 0
 RX
@@ -621,8 +621,8 @@ F 0 "#PWR0101" H 3100 800 50  0001 C CNN
 F 1 "+3V3" H 3115 1123 50  0000 C CNN
 F 2 "" H 3100 950 50  0001 C CNN
 F 3 "" H 3100 950 50  0001 C CNN
-	1    3100 950 
-	1    0    0    -1  
+	1    3100 950
+	1    0    0    -1
 $EndComp
 Wire Wire Line
 	2250 4150 2100 4150
@@ -639,7 +639,7 @@ F 1 "TestPoint" V 6155 3087 50  0000 L CNN
 F 2 "TestPoint:TestPoint_Pad_D1.0mm" H 6400 2900 50  0001 C CNN
 F 3 "~" H 6400 2900 50  0001 C CNN
 	1    6200 2900
-	0    -1   -1   0   
+	0    -1   -1   0
 $EndComp
 $Comp
 L Connector:TestPoint TP2
@@ -650,7 +650,7 @@ F 1 "TestPoint" V 6155 3287 50  0000 L CNN
 F 2 "TestPoint:TestPoint_Pad_D1.0mm" H 6400 3100 50  0001 C CNN
 F 3 "~" H 6400 3100 50  0001 C CNN
 	1    6200 3100
-	0    -1   -1   0   
+	0    -1   -1   0
 $EndComp
 $Comp
 L Connector:TestPoint TP3
@@ -661,7 +661,7 @@ F 1 "TestPoint" V 6155 3487 50  0000 L CNN
 F 2 "TestPoint:TestPoint_Pad_D1.0mm" H 6400 3300 50  0001 C CNN
 F 3 "~" H 6400 3300 50  0001 C CNN
 	1    6200 3300
-	0    -1   -1   0   
+	0    -1   -1   0
 $EndComp
 $Comp
 L Connector:TestPoint TP4
@@ -672,7 +672,7 @@ F 1 "TestPoint" V 6155 3687 50  0000 L CNN
 F 2 "TestPoint:TestPoint_Pad_D1.0mm" H 6400 3500 50  0001 C CNN
 F 3 "~" H 6400 3500 50  0001 C CNN
 	1    6200 3500
-	0    -1   -1   0   
+	0    -1   -1   0
 $EndComp
 $Comp
 L Connector:TestPoint TP5
@@ -683,7 +683,7 @@ F 1 "TestPoint" V 6155 3887 50  0000 L CNN
 F 2 "TestPoint:TestPoint_Pad_D1.0mm" H 6400 3700 50  0001 C CNN
 F 3 "~" H 6400 3700 50  0001 C CNN
 	1    6200 3700
-	0    -1   -1   0   
+	0    -1   -1   0
 $EndComp
 $Comp
 L Connector:TestPoint TP6
@@ -694,7 +694,7 @@ F 1 "TestPoint" V 6155 4087 50  0000 L CNN
 F 2 "TestPoint:TestPoint_Pad_D1.0mm" H 6400 3900 50  0001 C CNN
 F 3 "~" H 6400 3900 50  0001 C CNN
 	1    6200 3900
-	0    -1   -1   0   
+	0    -1   -1   0
 $EndComp
 Text GLabel 6200 2900 2    50   BiDi ~ 0
 TX
@@ -751,7 +751,7 @@ F 1 "Conn_01x04" H 4718 3926 50  0000 C CNN
 F 2 "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal" H 4800 3700 50  0001 C CNN
 F 3 "~" H 4800 3700 50  0001 C CNN
 	1    4800 3700
-	-1   0    0    -1  
+	-1   0    0    -1
 $EndComp
 Wire Notes Line
 	3550 4100 3550 3050
@@ -768,9 +768,9 @@ Wire Notes Line
 Wire Notes Line
 	2550 500  2550 3050
 Wire Notes Line
-	4850 2150 4850 500 
+	4850 2150 4850 500
 Wire Notes Line
-	6000 2150 6000 500 
+	6000 2150 6000 500
 Wire Notes Line
 	3850 2150 3850 3050
 $Comp
@@ -782,7 +782,7 @@ F 1 "10k" V 4584 2650 50  0000 C CNN
 F 2 "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" V 4630 2650 50  0001 C CNN
 F 3 "~" H 4700 2650 50  0001 C CNN
 	1    4700 2650
-	0    1    1    0   
+	0    1    1    0
 $EndComp
 $Comp
 L Device:R R5
@@ -793,7 +793,7 @@ F 1 "10k" V 4494 2800 50  0000 C CNN
 F 2 "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" V 4630 2800 50  0001 C CNN
 F 3 "~" H 4700 2800 50  0001 C CNN
 	1    4700 2800
-	0    -1   -1   0   
+	0    -1   -1   0
 $EndComp
 Text Notes 4300 2350 0    50   ~ 0
 Pull Ups
@@ -810,7 +810,7 @@ F 1 "+3V3" H 5015 2673 50  0000 C CNN
 F 2 "" H 5000 2500 50  0001 C CNN
 F 3 "" H 5000 2500 50  0001 C CNN
 	1    5000 2500
-	1    0    0    -1  
+	1    0    0    -1
 $EndComp
 Wire Wire Line
 	5000 2500 5000 2650

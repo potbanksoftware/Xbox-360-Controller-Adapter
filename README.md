@@ -57,5 +57,3 @@ Based on the following existing projects:
 
 * https://www.appliedcarbon.org/xboxrf.html#firmware
 * https://github.com/blackfin/xbox360RFmodule (MIT Licenced)
-
-
