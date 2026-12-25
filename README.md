@@ -21,7 +21,7 @@ This repository contains the PCB design files to adapt an Xbox 360 RF board to a
 
 | Reference	| Description								| Notes																					|
 | ---------	| ----------------------------------------- | ------------------------------------------------------------------------------------- |
-| J1		| USB Type C socket (XXX pins)				| https://www.aliexpress.com/item/1005007419369264.html (Q 16Pin version)				|
+| J1		| USB Type C socket (16 pins)				| https://www.aliexpress.com/item/1005007419369264.html (Q 16Pin version)				|
 | R1 R2		| 0805 Resistor 5.1kΩ						| USB C CC pin resistors																|
 | J2		| 4 pin right angle 2.54mm "DuPont" header	| Optional. For power and data instead of USB C. Fit this or J1, R1 & R2				|
 | U2		| ATtiny414									| https://www.mouser.co.uk/en/ProductDetail/Microchip-TechnologyATTINY414-SSNR			|
@@ -79,8 +79,6 @@ Place the vellum over the pegs and trace around the button arm and the bolt hole
 Then place back over pegs and use a soldering iron (a heat-set insert tip works great) to melt the plastic down to hold the vellum in place.
 
 ![Photograph of vellum installed in case lid](https://github.com/potbanksoftware/Xbox-360-Controller-Adapter/blob/master/images/vellum.JPG)
-
-TODO: routing wires
 
 Insert the PCB into the case with the components facing up.
 Secure the PCB in place with the 16mm bolts and 7mm hex standoffs.
