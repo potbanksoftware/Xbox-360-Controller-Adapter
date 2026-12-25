@@ -1,17 +1,17 @@
 # Xbox-360-Controller-Adapter
 
-PCB design files to adapt an Xbox 360 RF board to a PC controller adapter.
+Bare PCB for converting an [RF board](https://xenonlibrary.com/wiki/RF_Board) from an Xbox 360 into a DIY adapterto use wireless controllers with PC. Microsoft used to make an official adapter but it's long discontinued and goes for about £20 used. RF modules can be found for about £5 and with this board and the necessary components still comes to about half that.
 
-Also includes designs for a 3D-printable case and the necessary code.
+This repository contains the PCB design files to adapt an Xbox 360 RF board to a PC controller adapter, alongside designs for a 3D-printable case and the necessary code.
 
 ## Repository structure
 
 ```
-├── case									# OpenSCAD files for case.
-├── code									# PlatformIO/Arduino code.
-├── xbox_360_controller_adapter.kicad_pcb	# KiCad board layout
-├── xbox_360_controller_adapter.pro			# KiCad Project
-└── xbox_360_controller_adapter.sch			# KiCad Schematic
+├── case                                    # OpenSCAD files for case.
+├── code                                    # PlatformIO/Arduino code.
+├── xbox_360_controller_adapter.kicad_pcb   # KiCad board layout
+├── xbox_360_controller_adapter.pro         # KiCad Project
+└── xbox_360_controller_adapter.sch         # KiCad Schematic
 ```
 
 
@@ -45,11 +45,48 @@ Also includes designs for a 3D-printable case and the necessary code.
 
 ### Wiring
 
-TODO
+You can either use DuPont-style jumper wires cut in half, or crimp female connectors on yourself.
+All but one wire can be soldered test points on the RF board.
+I reccomend double checking the test points on your RF board match those shown below (and on the PCB) by testing continuity with the pins on the main connector in the corner of the RF board (pinout shown below).
+The final wire, for the button in the middle of the LED ring, must be soldered to the back of the main connector (or desolder the connector and use the through-hole pad).
+
+TODO: main connector pinout picture
+TODO: photo of finished wiring
+
+| Pin | Function | Connect To |
+| --- | -------- | ---------- |
+| 1	  | 3.3V     | TP18       |
+| 2	  | D–       | TP14       |
+| 3	  | D+       | TP13       |
+| 4	  | Switch   | TODO       |
+| 5	  | Data     | TP16       |
+| 6	  | Clock    | TP15       |
+| 7	  | Ground   | TP19       |
+
+
 
 ### Case Assembly
 
 TODO
+
+Cut an approximately 55mmx45mm square of vellum, coated paper or plain printer paper.
+Punch four holes to match the positions of the pegs on the case lid.
+A holepunch or leather punch will work.
+
+Place the vellum over the pegs and trace around the button arm and the bolt hole, and cut out to make space.
+Then place back over pegs and use a soldering iron (a heat-set insert tip works great) to melt the plastic down to hold the vellum in place.
+
+TODO: photos of vellum
+
+TODO: routing wires
+
+Insert the PCB into the case <TODO: which way up>. 
+Secure the PCB in place with the 16mm bolts and 7mm hex standoffs.
+Connect the wires from the RP board, being mindful of correct orientation.
+Then place the RF board into the case and onto the bolts. It can be a little stiff. 
+Secure the RF board with the 5mm hex standoffs. Place the lid on the case and secure with the 5mm bolts.
+
+
 
 ## Credits
 
