@@ -29,7 +29,7 @@ corner_radius = 2.5;
 // inner_corner_r = corner_radius-(wall_thickness/2);
 inner_corner_r = corner_radius / 2;
 
-module box() {
+module case() {
 	difference() {
 
 		union() {
@@ -195,5 +195,5 @@ module lid() {
 	}
 }
 
-box();
-// lid();
+case();
+// rotate([ 0, 180, 0 ]) lid();
