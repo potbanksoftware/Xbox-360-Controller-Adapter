@@ -69,6 +69,8 @@ The final wire, for the button in the middle of the LED ring, must be soldered t
 
 ### Case Assembly
 
+Your RF module might have a small white plastic cover over the LEDs and button, which must be removed before assembling. It just unclips. 
+
 Cut an approximately 55mmx45mm square of vellum, coated paper or plain printer paper.
 Punch four holes to match the positions of the pegs on the case lid.
 A holepunch or leather punch will work.
