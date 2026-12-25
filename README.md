@@ -50,8 +50,10 @@ All but one wire can be soldered test points on the RF board.
 I reccomend double checking the test points on your RF board match those shown below (and on the PCB) by testing continuity with the pins on the main connector in the corner of the RF board (pinout shown below).
 The final wire, for the button in the middle of the LED ring, must be soldered to the back of the main connector (or desolder the connector and use the through-hole pad).
 
-TODO: main connector pinout picture
-TODO: photo of finished wiring
+![Diagram of RF board main connector](https://github.com/potbanksoftware/Xbox-360-Controller-Adapter/blob/master/images/connector.png)
+
+![Photograph of wiring between PCB and RF board](https://github.com/potbanksoftware/Xbox-360-Controller-Adapter/blob/master/images/wiring_assembly.JPG)
+
 
 | Pin | Function | Connect To |
 | --- | -------- | ---------- |
@@ -76,15 +78,27 @@ A holepunch or leather punch will work.
 Place the vellum over the pegs and trace around the button arm and the bolt hole, and cut out to make space.
 Then place back over pegs and use a soldering iron (a heat-set insert tip works great) to melt the plastic down to hold the vellum in place.
 
-TODO: photos of vellum
+![Photograph of vellum installed in case lid](https://github.com/potbanksoftware/Xbox-360-Controller-Adapter/blob/master/images/vellum.JPG)
 
 TODO: routing wires
 
-Insert the PCB into the case <TODO: which way up>. 
+Insert the PCB into the case with the components facing up. 
 Secure the PCB in place with the 16mm bolts and 7mm hex standoffs.
+
+![Photograph of the PCB inserted into the case with bolts and standoffs installed](https://github.com/potbanksoftware/Xbox-360-Controller-Adapter/blob/master/images/case_with_pcb.JPG)
+
 Connect the wires from the RP board, being mindful of correct orientation.
+
+![Photograph of wiring between PCB and RF board](https://github.com/potbanksoftware/Xbox-360-Controller-Adapter/blob/master/images/wiring_assembly.JPG)
+
 Then place the RF board into the case and onto the bolts. It can be a little stiff. 
-Secure the RF board with the 5mm hex standoffs. Place the lid on the case and secure with the 5mm bolts.
+Secure the RF board with the 5mm hex standoffs.
+
+![Photograph of the RF board inserted into the case with standoffs installed](https://github.com/potbanksoftware/Xbox-360-Controller-Adapter/blob/master/images/case_with_rf.JPG)
+
+Place the lid on the case and secure with the 5mm bolts.
+
+![Photograph of the closed case with bolts installed](https://github.com/potbanksoftware/Xbox-360-Controller-Adapter/blob/master/images/case_closed.JPG)
 
 
 
