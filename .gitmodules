@@ -1,0 +1,3 @@
+[submodule "domdfcoding"]
+	path = domdfcoding
+	url = https://github.com/domdfcoding/kicad-part-library
