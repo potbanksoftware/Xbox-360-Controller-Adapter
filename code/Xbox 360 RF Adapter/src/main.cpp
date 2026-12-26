@@ -79,8 +79,8 @@ void loop() {
 		// TODO: require button to be held for x ms
 		// sendword(0x0C1);
 		// delay(100);
-		sendword(160);
-		delay(100);
+		// sendword(160);
+		// delay(100);
 		sendword(XBOX_SYNC); // Tell the RF module to sync with controllers!
 		// for (int i=0; i<=30; i++){
 		//   sendword(160);

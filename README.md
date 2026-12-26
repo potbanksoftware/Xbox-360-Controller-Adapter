@@ -26,13 +26,13 @@ This repository contains the PCB design files to adapt an Xbox 360 RF board to a
 | J2		| 4 pin right angle 2.54mm "DuPont" header	| Optional. For power and data instead of USB C. Fit this or J1, R1 & R2				|
 | U2		| ATtiny414									| https://www.mouser.co.uk/en/ProductDetail/Microchip-TechnologyATTINY414-SSNR			|
 | U1		| AZ1117-3.3 SOT-89-3						| https://www.mouser.co.uk/en/ProductDetail/Diodes-Incorporated/AZ1117CR-3.3TRG1		|
-| C1 C2		| 10uF Electrolytic Capacitor, 4mm diameter | https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/865080440002					|
+| C1 C2		| 10uF Electrolytic Capacitor, 4mm diameter | https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/865080440002				|
 | J3		| 7 pin right angle 2.54mm "DuPont" header	| For wires running to RF board.														|
 | D1		| 5mm x 2mm rectangular LED (red)			| https://www.aliexpress.com/item/1005007537249043.html									|
 | R3		| 0805 Resistor 1kΩ							| For power LED D1 																		|
 | C3		| 100nF Ceramic Capacitor 0808				| For U2																				|
 | J4		| 6 pin right angle 2.54mm "DuPont" header 	| For programming and UART.																|
-| J5		| 4 pin right angle 2.54mm "DuPont" header 	| Exposes remaining GPIO pins.															|
+| J5		| 4 pin right angle 2.54mm "DuPont" header 	| Optional. Exposes remaining GPIO pins.												|
 | R4 R5		| 0805 Resistor 10kΩ						| Optional pull-ups for data and clock lines. Required if RF board doesn't have them.	|
 
 ### Case Hardware
@@ -45,10 +45,13 @@ This repository contains the PCB design files to adapt an Xbox 360 RF board to a
 
 ### Wiring
 
-You can either use DuPont-style jumper wires cut in half, or crimp female connectors on yourself.
+You can either use DuPont-style jumper wires ([like this](https://www.aliexpress.com/item/1005013188366151.html)) cut in half, or crimp female connectors on yourself.
+You'll probably want an 8 pin housing too ([such as these](https://www.aliexpress.com/item/1005009281431363.html)).
+
 All but one wire can be soldered test points on the RF board.
 I reccomend double checking the test points on your RF board match those shown below (and on the PCB) by testing continuity with the pins on the main connector in the corner of the RF board (pinout shown below).
 The final wire, for the button in the middle of the LED ring, must be soldered to the back of the main connector (or desolder the connector and use the through-hole pad).
+Try to keep the wires short to minimise interference, and make sure the bolt holes aren't obstructed.
 
 ![Diagram of RF board main connector](https://github.com/potbanksoftware/Xbox-360-Controller-Adapter/blob/master/images/connector.png)
 
@@ -69,7 +72,7 @@ The final wire, for the button in the middle of the LED ring, must be soldered t
 
 ### Case Assembly
 
-Your RF module might have a small white plastic cover over the LEDs and button, which must be removed before assembling. It just unclips. 
+Your RF module might have a small white plastic cover over the LEDs and button, which must be removed before assembling. It just unclips.
 
 Cut an approximately 55mmx45mm square of vellum, coated paper or plain printer paper.
 Punch four holes to match the positions of the pegs on the case lid.
