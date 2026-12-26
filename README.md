@@ -6,6 +6,8 @@ RF modules can be found for about £5 and with this board and the necessary comp
 
 This repository contains the PCB design files to adapt an Xbox 360 RF board to a PC controller adapter, alongside designs for a 3D-printable case and the necessary code.
 
+<a href="https://lectronz.com/products/ggPakcgwupUOj5_z81QBOEfGw1ZQ4RGsTSt914QU/preview" alt="Buy it on Lectronz"><img src="https://lectronz-images.b-cdn.net/static/badges/buy-it-on-lectronz-small.png" /></a>
+
 ## Repository structure
 
 ```
@@ -36,6 +38,8 @@ This repository contains the PCB design files to adapt an Xbox 360 RF board to a
 | J4		| 6 pin right angle 2.54mm "DuPont" header 	| For programming and UART.																|
 | J5		| 4 pin right angle 2.54mm "DuPont" header 	| Optional. Exposes remaining GPIO pins.												|
 | R4 R5		| 0805 Resistor 10kΩ						| Optional pull-ups for data and clock lines. Required if RF board doesn't have them.	|
+
+[View interactive bill of materials](https://potbanksoftware.github.io/Xbox-360-Controller-Adapter/ibom.html).
 
 ### Case Hardware
 
