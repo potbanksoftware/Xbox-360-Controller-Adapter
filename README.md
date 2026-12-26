@@ -1,6 +1,8 @@
 # Xbox-360-Controller-Adapter
 
-Bare PCB for converting an [RF board](https://xenonlibrary.com/wiki/RF_Board) from an Xbox 360 into a DIY adapterto use wireless controllers with PC. Microsoft used to make an official adapter but it's long discontinued and goes for about £20 used. RF modules can be found for about £5 and with this board and the necessary components still comes to about half that.
+Bare PCB for converting an [RF board](https://xenonlibrary.com/wiki/RF_Board) from an Xbox 360 into a DIY adapter to use wireless controllers with PC.
+Microsoft used to make an official adapter but it's long discontinued and goes for about £20 used.
+RF modules can be found for about £5 and with this board and the necessary components you can make your own for about £10 in total.
 
 This repository contains the PCB design files to adapt an Xbox 360 RF board to a PC controller adapter, alongside designs for a 3D-printable case and the necessary code.
 
@@ -48,8 +50,8 @@ This repository contains the PCB design files to adapt an Xbox 360 RF board to a
 You can either use DuPont-style jumper wires ([like this](https://www.aliexpress.com/item/1005013188366151.html)) cut in half, or crimp female connectors on yourself.
 You'll probably want an 8 pin housing too ([such as these](https://www.aliexpress.com/item/1005009281431363.html)).
 
-All but one wire can be soldered test points on the RF board.
-I reccomend double checking the test points on your RF board match those shown below (and on the PCB) by testing continuity with the pins on the main connector in the corner of the RF board (pinout shown below).
+All but one wire can be soldered to test points on the RF board.
+I recommend double checking the test points on your RF board match those shown below (and on the PCB) by testing continuity with the pins on the main connector in the corner of the RF board (pinout shown below).
 The final wire, for the button in the middle of the LED ring, must be soldered to the back of the main connector (or desolder the connector and use the through-hole pad).
 Try to keep the wires short to minimise interference, and make sure the bolt holes aren't obstructed.
 
